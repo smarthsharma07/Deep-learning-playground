@@ -14,6 +14,10 @@ Deep-Learning-Playground/
 │   │   ├── customer_churn_prediction_using_ANN.py
 │   │   ├── Churn_Modelling.csv
 │   │   └── README.md
+│   │
+│   └── mnist-ann-playground/
+│       ├── <mnist-script>.py
+│       └── README.md
 │
 ├── experiments/
 └── README.md
@@ -25,7 +29,8 @@ Deep-Learning-Playground/
 
 | Project | Description | Status |
 |---|---|---|
-| [Customer Churn Prediction using ANN] | A feed-forward neural network built with TensorFlow/Keras to predict whether a bank customer will churn. Includes preprocessing, model training, evaluation, and learning-curve visualizations. | Initial implementation |
+| [Customer Churn Prediction using ANN](projects/customer-churn-ann/README.md) | A feed-forward neural network built with TensorFlow/Keras to predict whether a bank customer will churn. Includes preprocessing, model training, evaluation, and learning-curve visualizations. | Initial implementation |
+| [MNIST Digit Classification using ANN](projects/mnist-ann-playground/README.md) | A fully connected neural network built with TensorFlow/Keras to classify handwritten digits from the MNIST dataset. Explores image normalization, flattening, dense layers, softmax classification, and model evaluation. | Initial implementation |
 
 More projects and experiments will be added as I progress through deep learning concepts and try them in code.
 
