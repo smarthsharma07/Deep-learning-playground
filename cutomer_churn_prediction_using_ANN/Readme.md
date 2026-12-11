@@ -66,7 +66,7 @@ In the run shown during development, the model achieved **85.9% test accuracy** 
 | 0 — Stayed | 0.88 | 0.95 | 0.91 |
 | 1 — Churned | 0.72 | 0.50 | 0.59 |
 
-These are results from one run, not a guaranteed benchmark. Accuracy alone can be misleading when churn classes are imbalanced, so precision, recall, and F1-score—especially for the churn class—should also be considered.
+These are results from one run, not a guaranteed benchmark. Accuracy alone can be misleading when churn classes are imbalanced, so precision, recall, and F1-score especially for the churn class—should also be considered.
 
 ## Notes
 
