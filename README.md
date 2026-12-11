@@ -1,2 +1,62 @@
-# Deep-learning-playground
-A collection of hands-on deep learning implementations, experiments, and learning projects.
+# Deep Learning Playground
+
+A collection of hands-on deep learning implementations, experiments, and learning projects. This repository is my workspace for understanding neural networks by building them, testing ideas, studying the underlying concepts, and documenting what I learn along the way.
+
+The goal is to keep related learning work organized in one place rather than creating a separate GitHub repository for every small experiment.
+
+## Repository structure
+
+```text
+Deep-Learning-Playground/
+│
+├── projects/
+│   ├── customer-churn-ann/
+│   │   ├── customer_churn_prediction_using_ANN.py
+│   │   ├── Churn_Modelling.csv
+│   │   └── README.md
+│
+├── experiments/
+└── README.md
+```
+
+
+
+## Project index
+
+| Project | Description | Status |
+|---|---|---|
+| [Customer Churn Prediction using ANN] | A feed-forward neural network built with TensorFlow/Keras to predict whether a bank customer will churn. Includes preprocessing, model training, evaluation, and learning-curve visualizations. | Initial implementation |
+
+More projects and experiments will be added as I progress through deep learning concepts and try them in code.
+
+## Topics and tools
+
+This repository may include practical work involving:
+
+- Artificial neural networks and multilayer perceptrons
+- Forward propagation, loss functions, backpropagation, and gradient descent
+- Activation functions, optimizers, and weight initialization
+- Data preprocessing, model evaluation, and visualization
+- Regularization and techniques for improving generalization
+- Deep learning architectures and applications as I explore them
+
+Primary tools currently used include **Python**, **NumPy**, **Pandas**, **scikit-learn**, **TensorFlow/Keras**, and **Matplotlib**. The exact dependencies will vary by project and should be documented in that project's README.
+
+## Getting started
+
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   cd deep-learning-playground
+   ```
+
+2. Open the folder for the project you want to run under `projects/` or `experiments/`.
+
+3. Follow that folder's README for its dataset, environment setup, dependencies, and run instructions.
+
+## Notes
+
+- Projects may use different Python or library versions. Check the project-level instructions rather than assuming one environment works for everything.
+- Experiments and results may change as implementations are revisited and improved.
+- Contributions are not currently the focus; this repository primarily documents my personal learning and experimentation.
