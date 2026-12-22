@@ -9,17 +9,22 @@ The goal is to keep related learning work organized in one place rather than cre
 ```text
 Deep-Learning-Playground/
 │
-├── projects/
-│   ├── customer-churn-ann/
-│   │   ├── customer_churn_prediction_using_ANN.py
-│   │   ├── Churn_Modelling.csv
-│   │   └── README.md
-│   │
-│   └── mnist-ann-playground/
-│       ├── <mnist-script>.py
-│       └── README.md
+├── cat_dog_classifier/
+│   ├── .gitignore
+│   ├── cat_dog_classifier.pt
+│   ├── dog_vs_cat_classifier.py
+│   └── README.md
 │
-├── experiments/
+├── cutomer_churn_prediction_using_ANN/
+│   ├── Churn_Modelling.csv
+│   ├── customer_churn_ANN.py
+│   └── Readme.md
+│
+├── handwritten_digits_classification_using_ANN/
+│   ├── mnist_classification_using_ANN.py
+│   └── README.md
+│
+├── LICENSE
 └── README.md
 ```
 
@@ -29,8 +34,8 @@ Deep-Learning-Playground/
 
 | Project | Description | Status |
 |---|---|---|
-| [Customer Churn Prediction using ANN](projects/customer-churn-ann/README.md) | A feed-forward neural network built with TensorFlow/Keras to predict whether a bank customer will churn. Includes preprocessing, model training, evaluation, and learning-curve visualizations. | Initial implementation |
-| [MNIST Digit Classification using ANN](projects/mnist-ann-playground/README.md) | A fully connected neural network built with TensorFlow/Keras to classify handwritten digits from the MNIST dataset. Explores image normalization, flattening, dense layers, softmax classification, and model evaluation. | Initial implementation |
+| [Customer Churn Prediction using ANN](cutomer_churn_prediction_using_ANN/Readme.md) | A feed-forward neural network built with TensorFlow/Keras to predict whether a bank customer will churn. Includes preprocessing, model training, evaluation, and learning-curve visualizations. | Initial implementation |
+| [MNIST Digit Classification using ANN](handwritten_digits_classification_using_ANN/README.md) | A fully connected neural network built with TensorFlow/Keras to classify handwritten digits from the MNIST dataset. Explores image normalization, flattening, dense layers, softmax classification, and model evaluation. | Initial implementation |
 | [Cat and Dog Image Classifier](cat_dog_classifier/README.md) | A CUDA-ready PyTorch CNN with 32, 64, and 128-filter convolutional layers, training/validation, test metrics, and a saved model checkpoint. | Initial implementation |
 
 More projects and experiments will be added as I progress through deep learning concepts and try them in code.
@@ -57,7 +62,7 @@ Primary tools currently used include **Python**, **NumPy**, **Pandas**, **scikit
    cd deep-learning-playground
    ```
 
-2. Open the folder for the project you want to run under `projects/` or `experiments/`.
+2. Open the folder for the project you want to run in the repository root.
 
 3. Follow that folder's README for its dataset, environment setup, dependencies, and run instructions.
 
