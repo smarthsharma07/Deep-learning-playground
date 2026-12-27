@@ -24,11 +24,13 @@ Deep-Learning-Playground/
 │   ├── mnist_classification_using_ANN.py
 │   └── README.md
 │
+├── next word predictor/
+│   ├── main.py
+│   └── README.md
+│
 ├── LICENSE
 └── README.md
 ```
-
-
 
 ## Project index
 
@@ -37,6 +39,7 @@ Deep-Learning-Playground/
 | [Customer Churn Prediction using ANN](cutomer_churn_prediction_using_ANN/Readme.md) | A feed-forward neural network built with TensorFlow/Keras to predict whether a bank customer will churn. Includes preprocessing, model training, evaluation, and learning-curve visualizations. | Initial implementation |
 | [MNIST Digit Classification using ANN](handwritten_digits_classification_using_ANN/README.md) | A fully connected neural network built with TensorFlow/Keras to classify handwritten digits from the MNIST dataset. Explores image normalization, flattening, dense layers, softmax classification, and model evaluation. | Initial implementation |
 | [Cat and Dog Image Classifier](cat_dog_classifier/README.md) | A CUDA-ready PyTorch CNN with 32, 64, and 128-filter convolutional layers, training/validation, test metrics, and a saved model checkpoint. | Initial implementation |
+| [Next Word Predictor](next%20word%20predictor/README.md) | A word-level LSTM language model built with TensorFlow/Keras and trained on an FAQ corpus to predict and autocomplete multi-word sequences from seed prompts. | Initial implementation |
 
 More projects and experiments will be added as I progress through deep learning concepts and try them in code.
 
@@ -45,13 +48,15 @@ More projects and experiments will be added as I progress through deep learning 
 This repository may include practical work involving:
 
 - Artificial neural networks and multilayer perceptrons
+- Convolutional neural networks (CNNs) and image classification
+- Recurrent neural networks (LSTMs) and sequence modeling
 - Forward propagation, loss functions, backpropagation, and gradient descent
 - Activation functions, optimizers, and weight initialization
 - Data preprocessing, model evaluation, and visualization
 - Regularization and techniques for improving generalization
 - Deep learning architectures and applications as I explore them
 
-Primary tools currently used include **Python**, **NumPy**, **Pandas**, **scikit-learn**, **TensorFlow/Keras**, and **Matplotlib**. The exact dependencies will vary by project and should be documented in that project's README.
+Primary tools currently used include **Python**, **NumPy**, **Pandas**, **scikit-learn**, **TensorFlow/Keras**, **PyTorch**, and **Matplotlib**. The exact dependencies will vary by project and should be documented in that project's README.
 
 ## Getting started
 
